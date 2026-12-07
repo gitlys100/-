@@ -1,0 +1,6 @@
+{
+  "name": "선생님의 쉼표",
+  "description": "지친 하루를 마친 교사를 위한 조용한 공감 상담과 마음 휴식 공간",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
